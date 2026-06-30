@@ -1,0 +1,54 @@
+{
+  "report_metadata": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-29T10:12:17.334800+00:00",
+    "master_file": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\master\\master_bank_statistics.parquet"
+  },
+  "filters_applied": {
+    "category": null,
+    "banks": null,
+    "start": null,
+    "end": null
+  },
+  "input_summary": {
+    "bank_rows": 3298,
+    "unique_banks": 66,
+    "date_range": {
+      "earliest": "2022-01",
+      "latest": "2026-05"
+    }
+  },
+  "output_files": {
+    "kpi_summary.parquet": {
+      "rows": 318,
+      "size_bytes": 27260,
+      "path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics\\kpi_summary.parquet"
+    },
+    "market_share.parquet": {
+      "rows": 3298,
+      "size_bytes": 199399,
+      "path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics\\market_share.parquet"
+    },
+    "growth_metrics.parquet": {
+      "rows": 4024,
+      "size_bytes": 686915,
+      "path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics\\growth_metrics.parquet"
+    },
+    "productivity.parquet": {
+      "rows": 3298,
+      "size_bytes": 245930,
+      "path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics\\productivity.parquet"
+    },
+    "rankings.parquet": {
+      "rows": 7670,
+      "size_bytes": 33588,
+      "path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics\\rankings.parquet"
+    },
+    "trend_data.parquet": {
+      "rows": 50622,
+      "size_bytes": 205662,
+      "path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics\\trend_data.parquet"
+    }
+  },
+  "total_output_bytes": 1398754
+}

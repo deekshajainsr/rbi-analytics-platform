@@ -1,0 +1,55 @@
+2026-06-29 15:42:21  INFO      [validate_pipeline]  ======================================================================
+2026-06-29 15:42:21  INFO      [validate_pipeline]  RBI Analytics Validator  |  v1.0.0  (READ-ONLY)
+2026-06-29 15:42:21  INFO      [validate_pipeline]    Master file   : C:\Users\HP\Downloads\rbi\rbi-analytics\data\master\master_bank_statistics.parquet
+2026-06-29 15:42:21  INFO      [validate_pipeline]    Analytics dir : C:\Users\HP\Downloads\rbi\rbi-analytics\data\analytics
+2026-06-29 15:42:21  INFO      [validate_pipeline]  ======================================================================
+2026-06-29 15:42:21  INFO      [validate_pipeline]  --- INTEGRITY ---
+2026-06-29 15:42:21  INFO      [analytics.validation.integrity]  IntegrityValidator: loading master dataset...
+2026-06-29 15:42:21  INFO      [analytics.metrics.filters]  Loaded master dataset: 5033 rows × 47 cols
+2026-06-29 15:42:21  INFO      [analytics.metrics.filters]  Bank rows after filter: 3298
+2026-06-29 15:42:21  INFO      [analytics.validation.integrity]  IntegrityValidator: 3298 bank rows loaded
+2026-06-29 15:42:21  INFO      [validate_pipeline]  INTEGRITY: PASS  (15/15 checks passed, 0 critical failures)
+2026-06-29 15:42:21  INFO      [validate_pipeline]  --- KPI ---
+2026-06-29 15:42:21  INFO      [analytics.validation.kpi]  KPIValidator: loading data...
+2026-06-29 15:42:21  INFO      [analytics.metrics.filters]  Loaded master dataset: 5033 rows × 47 cols
+2026-06-29 15:42:21  INFO      [analytics.metrics.filters]  Bank rows after filter: 3298
+2026-06-29 15:42:21  INFO      [validate_pipeline]  KPI: PASS  (16/16 checks passed, 0 critical failures)
+2026-06-29 15:42:21  INFO      [validate_pipeline]  --- MARKET_SHARE ---
+2026-06-29 15:42:21  INFO      [analytics.validation.market_share]  MarketShareValidator: loading market_share.parquet...
+2026-06-29 15:42:21  INFO      [validate_pipeline]  MARKET_SHARE: PASS  (10/10 checks passed, 0 critical failures)
+2026-06-29 15:42:21  INFO      [validate_pipeline]  --- GROWTH ---
+2026-06-29 15:42:21  INFO      [analytics.validation.growth]  GrowthValidator: loading data...
+2026-06-29 15:42:21  INFO      [analytics.metrics.filters]  Loaded master dataset: 5033 rows × 47 cols
+2026-06-29 15:42:21  INFO      [analytics.metrics.filters]  Bank rows after filter: 3298
+2026-06-29 15:42:21  INFO      [analytics.validation.growth]  GrowthValidator: recomputing MoM...
+2026-06-29 15:42:22  INFO      [analytics.validation.growth]  GrowthValidator: recomputing YoY...
+2026-06-29 15:42:22  INFO      [validate_pipeline]  GROWTH: PASS  (22/22 checks passed, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]  --- RANKINGS ---
+2026-06-29 15:42:22  INFO      [analytics.validation.rankings]  RankingsValidator: loading data...
+2026-06-29 15:42:22  INFO      [analytics.metrics.filters]  Loaded master dataset: 5033 rows × 47 cols
+2026-06-29 15:42:22  INFO      [analytics.metrics.filters]  Bank rows after filter: 3298
+2026-06-29 15:42:22  INFO      [validate_pipeline]  RANKINGS: PASS  (28/28 checks passed, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]  --- PRODUCTIVITY ---
+2026-06-29 15:42:22  INFO      [analytics.validation.productivity]  ProductivityValidator: loading data...
+2026-06-29 15:42:22  INFO      [analytics.metrics.filters]  Loaded master dataset: 5033 rows × 47 cols
+2026-06-29 15:42:22  INFO      [analytics.metrics.filters]  Bank rows after filter: 3298
+2026-06-29 15:42:22  INFO      [validate_pipeline]  PRODUCTIVITY: PASS  (14/14 checks passed, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]  Writing validation_report.json...
+2026-06-29 15:42:22  INFO      [validate_pipeline]    Written: C:\Users\HP\Downloads\rbi\rbi-analytics\reports\validation_report.json
+2026-06-29 15:42:22  INFO      [validate_pipeline]  ======================================================================
+2026-06-29 15:42:22  INFO      [validate_pipeline]  VALIDATION SUMMARY
+2026-06-29 15:42:22  INFO      [validate_pipeline]  
+2026-06-29 15:42:22  INFO      [validate_pipeline]    integrity           PASS  (15/15 checks, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]    kpi                 PASS  (16/16 checks, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]    market_share        PASS  (10/10 checks, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]    growth              PASS  (22/22 checks, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]    rankings            PASS  (28/28 checks, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]    productivity        PASS  (14/14 checks, 0 critical failures)
+2026-06-29 15:42:22  INFO      [validate_pipeline]  
+2026-06-29 15:42:22  INFO      [validate_pipeline]    Total checks : 105
+2026-06-29 15:42:22  INFO      [validate_pipeline]    Passed       : 105
+2026-06-29 15:42:22  INFO      [validate_pipeline]    Failed (crit): 0
+2026-06-29 15:42:22  INFO      [validate_pipeline]  
+2026-06-29 15:42:22  INFO      [validate_pipeline]    RESULT: ** PASS **  All critical checks passed.
+2026-06-29 15:42:22  INFO      [validate_pipeline]  ======================================================================
+2026-06-29 15:42:22  INFO      [validate_pipeline]  Validation log: C:\Users\HP\Downloads\rbi\rbi-analytics\logs\validation.log

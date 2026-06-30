@@ -1,0 +1,61 @@
+2026-06-29 15:42:16  INFO      [run_analytics]  ======================================================================
+2026-06-29 15:42:16  INFO      [run_analytics]  RBI Analytics Engine  |  v1.0.0
+2026-06-29 15:42:16  INFO      [run_analytics]    Master file  : C:\Users\HP\Downloads\rbi\rbi-analytics\data\master\master_bank_statistics.parquet
+2026-06-29 15:42:16  INFO      [run_analytics]    Output dir   : C:\Users\HP\Downloads\rbi\rbi-analytics\data\analytics
+2026-06-29 15:42:16  INFO      [run_analytics]  ======================================================================
+2026-06-29 15:42:16  INFO      [run_analytics]  Loading master dataset...
+2026-06-29 15:42:16  INFO      [analytics.metrics.filters]  Loaded master dataset: 5033 rows × 47 cols
+2026-06-29 15:42:16  INFO      [analytics.metrics.filters]  Bank rows after filter: 3298
+2026-06-29 15:42:16  INFO      [run_analytics]  Loaded: 3298 bank rows
+2026-06-29 15:42:16  INFO      [run_analytics]  Dataset: 3298 rows | 66 banks | 2022-01 -> 2026-05
+2026-06-29 15:42:16  INFO      [run_analytics]  --- KPI Calculator ---
+2026-06-29 15:42:16  INFO      [analytics.metrics.kpi]  Computing system-level monthly KPIs...
+2026-06-29 15:42:16  INFO      [analytics.metrics.kpi]  Computing category-level monthly KPIs...
+2026-06-29 15:42:16  INFO      [analytics.metrics.kpi]  KPIs: 53 system months, 265 category-month rows
+2026-06-29 15:42:16  INFO      [run_analytics]  --- Market Share Calculator ---
+2026-06-29 15:42:16  INFO      [analytics.metrics.market_share]  Computing per-bank market share...
+2026-06-29 15:42:16  INFO      [analytics.metrics.market_share]  Market share: 3298 bank-month rows
+2026-06-29 15:42:16  INFO      [run_analytics]  --- Growth Calculator ---
+2026-06-29 15:42:16  INFO      [analytics.metrics.growth]  Computing growth metrics (MoM, YoY, rolling-3)...
+2026-06-29 15:42:17  INFO      [analytics.metrics.growth]  Computing CAGR per bank per metric...
+2026-06-29 15:42:17  INFO      [analytics.metrics.growth]  Growth: 3298 periodic rows, 726 CAGR rows
+2026-06-29 15:42:17  INFO      [run_analytics]  --- Productivity Calculator ---
+2026-06-29 15:42:17  INFO      [analytics.metrics.productivity]  Computing per-bank productivity metrics...
+2026-06-29 15:42:17  INFO      [analytics.metrics.productivity]  Productivity: 3298 bank-month rows
+2026-06-29 15:42:17  INFO      [run_analytics]  --- Rankings Calculator ---
+2026-06-29 15:42:17  INFO      [analytics.metrics.rankings]  Computing bank rankings...
+2026-06-29 15:42:17  INFO      [analytics.metrics.rankings]  Rankings: 7420 top-bottom rows, 140 snapshot rows, 110 fastest-growing rows
+2026-06-29 15:42:17  INFO      [run_analytics]  --- Trends Calculator ---
+2026-06-29 15:42:17  INFO      [analytics.metrics.trends]  Computing trend datasets (long format)...
+2026-06-29 15:42:17  INFO      [analytics.metrics.trends]  Trends: 742 system rows, 3710 category rows, 46170 bank rows
+2026-06-29 15:42:17  INFO      [run_analytics]  --- Analytics Exporter ---
+2026-06-29 15:42:17  INFO      [analytics.metrics.exporter]  Written: kpi_summary.parquet  (318 rows, 26.6 KB)
+2026-06-29 15:42:17  INFO      [analytics.metrics.exporter]  Written: market_share.parquet  (3298 rows, 194.7 KB)
+2026-06-29 15:42:17  INFO      [analytics.metrics.exporter]  Written: growth_metrics.parquet  (4024 rows, 670.8 KB)
+2026-06-29 15:42:17  INFO      [analytics.metrics.exporter]  Written: productivity.parquet  (3298 rows, 240.2 KB)
+2026-06-29 15:42:17  INFO      [analytics.metrics.exporter]  Written: rankings.parquet  (7670 rows, 32.8 KB)
+2026-06-29 15:42:17  INFO      [analytics.metrics.exporter]  Written: trend_data.parquet  (50622 rows, 200.8 KB)
+2026-06-29 15:42:17  INFO      [run_analytics]  Writing analytics_report.json...
+2026-06-29 15:42:17  INFO      [run_analytics]    Written: C:\Users\HP\Downloads\rbi\rbi-analytics\reports\analytics_report.json
+2026-06-29 15:42:17  INFO      [run_analytics]  ======================================================================
+2026-06-29 15:42:17  INFO      [run_analytics]  ANALYTICS SUMMARY
+2026-06-29 15:42:17  INFO      [run_analytics]    Input rows      : 3298  (66 unique banks)
+2026-06-29 15:42:17  INFO      [run_analytics]    Date range      : 2022-01 -> 2026-05
+2026-06-29 15:42:17  INFO      [run_analytics]    KPI months      : 53  (system)  |  265 (category-month rows)
+2026-06-29 15:42:17  INFO      [run_analytics]    Market share    : 3298 bank-month rows
+2026-06-29 15:42:17  INFO      [run_analytics]    Growth rows     : 3298 periodic  |  726 CAGR
+2026-06-29 15:42:17  INFO      [run_analytics]    Productivity    : 3298 bank-month rows
+2026-06-29 15:42:17  INFO      [run_analytics]    Rankings        : 7420 top-bottom  |  110 fastest-growing
+2026-06-29 15:42:17  INFO      [run_analytics]    Trend rows      : 742 system  |  3710 category  |  46170 bank
+2026-06-29 15:42:17  INFO      [run_analytics]  
+2026-06-29 15:42:17  INFO      [run_analytics]    Files written:
+2026-06-29 15:42:17  INFO      [run_analytics]      kpi_summary.parquet             318 rows  26.6 KB
+2026-06-29 15:42:17  INFO      [run_analytics]      market_share.parquet            3298 rows  194.7 KB
+2026-06-29 15:42:17  INFO      [run_analytics]      growth_metrics.parquet          4024 rows  670.8 KB
+2026-06-29 15:42:17  INFO      [run_analytics]      productivity.parquet            3298 rows  240.2 KB
+2026-06-29 15:42:17  INFO      [run_analytics]      rankings.parquet                7670 rows  32.8 KB
+2026-06-29 15:42:17  INFO      [run_analytics]      trend_data.parquet              50622 rows  200.8 KB
+2026-06-29 15:42:17  INFO      [run_analytics]    Total output    : 1366.0 KB
+2026-06-29 15:42:17  INFO      [run_analytics]    Report          : C:\Users\HP\Downloads\rbi\rbi-analytics\reports\analytics_report.json
+2026-06-29 15:42:17  INFO      [run_analytics]    Log             : C:\Users\HP\Downloads\rbi\rbi-analytics\logs\analytics.log
+2026-06-29 15:42:17  INFO      [run_analytics]  ======================================================================

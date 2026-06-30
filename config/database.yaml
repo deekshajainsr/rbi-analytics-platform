@@ -1,0 +1,18 @@
+# config/database.yaml
+# PostgreSQL connection and loader configuration for the RBI Analytics Platform.
+
+connection:
+  host:     localhost
+  port:     5432
+  database: rbi_analytics
+  username: postgres
+  password: RBI@2026!
+  # PostgreSQL schema (namespace).  Tables are created here via SET search_path.
+  # Use 'public' for the default schema.
+  schema:   public
+
+loader:
+  # Rows per executemany batch.  Larger batches are faster but use more memory.
+  batch_size: 5000
+  # Log a progress line every N rows during a single table load.
+  log_progress_every: 10000

@@ -1,0 +1,45 @@
+# Version control
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+.eggs
+dist
+build
+*.so
+
+# Virtual environments
+venv
+.venv
+env
+.env
+
+# Node / frontend build artefacts
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Data that is regenerated or not needed in the image
+data/raw
+data/cleaned
+data/processed
+logs
+reports
+
+# Dev tooling
+.pytest_cache
+tests
+notebooks
+*.log
+*.tmp
+
+# IDE
+.vscode
+.idea
+*.swp

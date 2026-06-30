@@ -1,0 +1,357 @@
+{
+  "report_metadata": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-29T10:12:16.105389+00:00",
+    "schema_version": "1.0.0",
+    "source_file_count": 53,
+    "source_files": [
+      "Apr2022.parquet",
+      "Apr2023.parquet",
+      "Apr2024.parquet",
+      "Apr2025.parquet",
+      "Apr2026.parquet",
+      "Aug2022.parquet",
+      "Aug2023.parquet",
+      "Aug2024.parquet",
+      "Aug2025.parquet",
+      "Dec2022.parquet",
+      "Dec2023.parquet",
+      "Dec2024.parquet",
+      "Dec2025.parquet",
+      "Feb2022.parquet",
+      "Feb2023.parquet",
+      "Feb2024.parquet",
+      "Feb2025.parquet",
+      "Feb2026.parquet",
+      "Jan2022.parquet",
+      "Jan2023.parquet",
+      "Jan2024.parquet",
+      "Jan2025.parquet",
+      "Jan2026.parquet",
+      "Jul2022.parquet",
+      "Jul2023.parquet",
+      "Jul2024.parquet",
+      "Jul2025.parquet",
+      "Jun2022.parquet",
+      "Jun2023.parquet",
+      "Jun2024.parquet",
+      "Jun2025.parquet",
+      "Mar2022.parquet",
+      "Mar2023.parquet",
+      "Mar2024.parquet",
+      "Mar2025.parquet",
+      "Mar2026.parquet",
+      "May2022.parquet",
+      "May2023.parquet",
+      "May2024.parquet",
+      "May2025.parquet",
+      "May2026.parquet",
+      "Nov2022.parquet",
+      "Nov2023.parquet",
+      "Nov2024.parquet",
+      "Nov2025.parquet",
+      "Oct2022.parquet",
+      "Oct2023.parquet",
+      "Oct2024.parquet",
+      "Oct2025.parquet",
+      "Sep2022.parquet",
+      "Sep2023.parquet",
+      "Sep2024.parquet",
+      "Sep2025.parquet"
+    ]
+  },
+  "row_counts": {
+    "total_rows": 5033,
+    "bank_rows": 3298,
+    "other_rows": 1735
+  },
+  "bank_counts": {
+    "unique_banks": 65,
+    "date_range_earliest": "2022-01",
+    "date_range_latest": "2026-05"
+  },
+  "bank_category_counts": {
+    "by_category_bank_count": {
+      "Foreign": 13,
+      "Payments Bank": 6,
+      "Private Sector": 22,
+      "Public Sector": 12,
+      "Small Finance Bank": 12
+    },
+    "by_category_row_count": {
+      "Foreign": 587,
+      "Payments Bank": 316,
+      "Private Sector": 1157,
+      "Public Sector": 636,
+      "Small Finance Bank": 601
+    },
+    "unknown_count": 0,
+    "unknown_banks": []
+  },
+  "merger_crosswalk": {
+    "crosswalk_entries": 18,
+    "unique_banks_mapped": 18,
+    "rows_mapped": 165,
+    "mapped_name_pairs": [
+      [
+        "AMERICAN EXPRESS",
+        "AMERICAN EXPRESS BANKING CORPORATION"
+      ],
+      [
+        "CAPITAL SMALL FINANCE BANK LIMITED",
+        "CAPITAL SMALL FINANCE BANK LTD"
+      ],
+      [
+        "CATHOLIC SYRIAN BANK LTD",
+        "CSB BANK LTD"
+      ],
+      [
+        "DBS BANK",
+        "DBS INDIA BANK LTD"
+      ],
+      [
+        "EQUITAS SMALL FINANCE BANK LIMITED",
+        "EQUITAS SMALL FINANCE BANK LTD"
+      ],
+      [
+        "ESAF SMALL FINANCE BANK LIMITED",
+        "ESAF SMALL FINANCE BANK LTD"
+      ],
+      [
+        "FINCARE SMALL FINANCE BANK LIMITED",
+        "FINCARE SMALL FINANCE BANK LTD"
+      ],
+      [
+        "HONGKONG AND SHANGHAI BKG CORPN",
+        "HSBC LTD"
+      ],
+      [
+        "IDFC Bank Limited",
+        "IDFC FIRST BANK LTD"
+      ],
+      [
+        "JANA SMALL FINANCE BANK LIMITED",
+        "JANA SMALL FINANCE BANK LTD"
+      ],
+      [
+        "NORTH EAST SMALL FINANCE BANK LIMITED",
+        "SLICE SMALL FINANCE BANK LTD"
+      ],
+      [
+        "NORTH EAST SMALL FINANCE BANK LTD",
+        "SLICE SMALL FINANCE BANK LTD"
+      ],
+      [
+        "RATNAKAR BANK LIMITED",
+        "RBL BANK LTD"
+      ],
+      [
+        "SHIVALIK SMALL FINANCE BANK LIMITED",
+        "SHIVALIK SMALL FINANCE BANK LTD"
+      ],
+      [
+        "SURYODAY SMALL FINANCE BANK LIMITED",
+        "SURYODAY SMALL FINANCE BANK LTD"
+      ],
+      [
+        "UJJIVAN SMALL FINANCE BANK LIMITED",
+        "UJJIVAN SMALL FINANCE BANK LTD"
+      ],
+      [
+        "UNITY SMALL FINANCE BANK LIMITED",
+        "UNITY SMALL FINANCE BANK LTD"
+      ],
+      [
+        "UTKARSH SMALL FINANCE BANK LIMITED",
+        "UTKARSH SMALL FINANCE BANK LTD"
+      ]
+    ]
+  },
+  "duplicate_check": {
+    "passed": true,
+    "duplicate_count": 0,
+    "duplicates": []
+  },
+  "missing_months": {
+    "coverage_check_run": true,
+    "expected_bank_months": 3445,
+    "actual_bank_months": 3297,
+    "banks_with_gaps": 9,
+    "coverage_gap_sample": {
+      "BANK OF BAHRAIN & KUWAIT B.S.C": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11"
+      ],
+      "DOHA BANK Q.P.S.C": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11"
+      ],
+      "FINCARE SMALL FINANCE BANK LTD": [
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05"
+      ],
+      "KEB HANA BANK": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11"
+      ],
+      "KOOKMIN BANK": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11"
+      ],
+      "NAINITAL BANK LTD": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09"
+      ],
+      "PAYTM PAYMENTS BANK": [
+        "2026-04",
+        "2026-05"
+      ],
+      "SHIVALIK SMALL FINANCE BANK LTD": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09"
+      ],
+      "WOORI BANK": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10"
+      ]
+    }
+  },
+  "export": {
+    "parquet_path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\master\\master_bank_statistics.parquet",
+    "csv_path": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\master\\master_bank_statistics.csv",
+    "rows_exported": 5033,
+    "columns_exported": 47,
+    "parquet_size_bytes": 319221,
+    "csv_size_bytes": 1262295
+  }
+}

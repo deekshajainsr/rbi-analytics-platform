@@ -1,0 +1,366 @@
+2026-06-29 10:59:55  INFO      ====================================================================
+2026-06-29 10:59:55  INFO      RBI Bank-wise ATM/POS/Card Statistics  |  Bulk downloader
+2026-06-29 10:59:55  INFO      Range    : Jan 2022  to  May 2026  (53 months)
+2026-06-29 10:59:55  INFO      Output   : C:\Users\HP\Downloads\rbi\rbi-analytics\data\raw
+2026-06-29 10:59:55  INFO      Manifest : C:\Users\HP\Downloads\rbi\rbi-analytics\download_manifest.json
+2026-06-29 10:59:55  INFO      Log      : C:\Users\HP\Downloads\rbi\rbi-analytics\download_rbi_data.log
+2026-06-29 10:59:55  INFO      ====================================================================
+2026-06-29 10:59:55  INFO      [FETCH]     Jan2022  (January 2022)
+2026-06-29 10:59:59  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATM2022JANUARY1C73A4D5438C48959894AEC2DA8AB3C5.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 10:59:59  INFO      [DONE]      Jan2022  |  ATM2022JANUARY1C73A4D5438C48959894AEC2DA8AB3C5.XLSX  |  ok (21,275 bytes, 13 ZIP entries)
+2026-06-29 11:00:00  INFO      [FETCH]     Feb2022  (February 2022)
+2026-06-29 11:00:03  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMFEBRUARY2022032DBE15C26844218E873BE29E764862.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:03  INFO      [DONE]      Feb2022  |  ATMFEBRUARY2022032DBE15C26844218E873BE29E764862.XLSX  |  ok (23,921 bytes, 15 ZIP entries)
+2026-06-29 11:00:04  INFO      [FETCH]     Mar2022  (March 2022)
+2026-06-29 11:00:06  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCARDSTATISTICSM202238D403B4F64C4257B7FB8542E1058924.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:06  INFO      [DONE]      Mar2022  |  ATMCARDSTATISTICSM202238D403B4F64C4257B7FB8542E1058924.XLSX  |  ok (27,968 bytes, 13 ZIP entries)
+2026-06-29 11:00:08  INFO      [FETCH]     Apr2022  (April 2022)
+2026-06-29 11:00:11  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAICSAPRIL2022DCE60947F453408BB0B9B12FC25B4FB3.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:11  INFO      [DONE]      Apr2022  |  ATMAICSAPRIL2022DCE60947F453408BB0B9B12FC25B4FB3.XLSX  |  ok (28,358 bytes, 13 ZIP entries)
+2026-06-29 11:00:13  INFO      [FETCH]     May2022  (May 2022)
+2026-06-29 11:00:15  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATM24062022B1682B16A8DE46F9A4EF93B1A45F4483.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:15  INFO      [DONE]      May2022  |  ATM24062022B1682B16A8DE46F9A4EF93B1A45F4483.XLSX  |  ok (28,253 bytes, 13 ZIP entries)
+2026-06-29 11:00:16  INFO      [FETCH]     Jun2022  (June 2022)
+2026-06-29 11:00:19  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJUNE2022609740452711440CA003589C4F9CA184.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:19  INFO      [DONE]      Jun2022  |  ATMJUNE2022609740452711440CA003589C4F9CA184.XLSX  |  ok (28,240 bytes, 13 ZIP entries)
+2026-06-29 11:00:20  INFO      [FETCH]     Jul2022  (July 2022)
+2026-06-29 11:00:23  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJULY20224C14FCD4FB824FF88D5F00BD92FF64C7.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:23  INFO      [DONE]      Jul2022  |  ATMJULY20224C14FCD4FB824FF88D5F00BD92FF64C7.XLSX  |  ok (49,533 bytes, 15 ZIP entries)
+2026-06-29 11:00:24  INFO      [FETCH]     Aug2022  (August 2022)
+2026-06-29 11:00:26  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAUGUST20222A25E249961C42F5B5AD54F25F2FC9FD.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:27  INFO      [DONE]      Aug2022  |  ATMAUGUST20222A25E249961C42F5B5AD54F25F2FC9FD.XLSX  |  ok (49,972 bytes, 15 ZIP entries)
+2026-06-29 11:00:28  INFO      [FETCH]     Sep2022  (September 2022)
+2026-06-29 11:00:30  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMSEPT2022757FCD4121974841840DF3A80AA9B5F0.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:30  INFO      [DONE]      Sep2022  |  ATMSEPT2022757FCD4121974841840DF3A80AA9B5F0.XLSX  |  ok (27,977 bytes, 12 ZIP entries)
+2026-06-29 11:00:32  INFO      [FETCH]     Oct2022  (October 2022)
+2026-06-29 11:00:34  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMOCTOBER202268A5EE9DC3C8404D931EEED487A22380.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:34  INFO      [DONE]      Oct2022  |  ATMOCTOBER202268A5EE9DC3C8404D931EEED487A22380.XLSX  |  ok (28,965 bytes, 13 ZIP entries)
+2026-06-29 11:00:35  INFO      [FETCH]     Nov2022  (November 2022)
+2026-06-29 11:00:37  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMNOVEMBER202258C819A62B7A4E62A5CD18B89722B406.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:37  INFO      [DONE]      Nov2022  |  ATMNOVEMBER202258C819A62B7A4E62A5CD18B89722B406.XLSX  |  ok (29,506 bytes, 13 ZIP entries)
+2026-06-29 11:00:39  INFO      [FETCH]     Dec2022  (December 2022)
+2026-06-29 11:00:41  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMDECEMBER2022CFA6547F8B7F4CAD9711F84B0FDA47B4.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:41  INFO      [DONE]      Dec2022  |  ATMDECEMBER2022CFA6547F8B7F4CAD9711F84B0FDA47B4.XLSX  |  ok (29,589 bytes, 13 ZIP entries)
+2026-06-29 11:00:43  INFO      [FETCH]     Jan2023  (January 2023)
+2026-06-29 11:00:45  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/01ATM202390AF58B0729E4A70A0665091361E142A.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:45  INFO      [DONE]      Jan2023  |  01ATM202390AF58B0729E4A70A0665091361E142A.XLSX  |  ok (29,427 bytes, 13 ZIP entries)
+2026-06-29 11:00:47  INFO      [FETCH]     Feb2023  (February 2023)
+2026-06-29 11:00:49  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCARDSFEBRUARY23338AEF0694164CA3A9699D81995BBD86.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:49  INFO      [DONE]      Feb2023  |  ATMCARDSFEBRUARY23338AEF0694164CA3A9699D81995BBD86.XLSX  |  ok (29,550 bytes, 13 ZIP entries)
+2026-06-29 11:00:50  INFO      [FETCH]     Mar2023  (March 2023)
+2026-06-29 11:00:52  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCARDSMARCH2326696F4AA2574B6FBA44619F2E06D710.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:52  INFO      [DONE]      Mar2023  |  ATMCARDSMARCH2326696F4AA2574B6FBA44619F2E06D710.XLSX  |  ok (29,565 bytes, 13 ZIP entries)
+2026-06-29 11:00:54  INFO      [FETCH]     Apr2023  (April 2023)
+2026-06-29 11:00:56  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCARDSAPRIL20238B7180C64D8C4C0E9DC53416B47F32F5.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:00:56  INFO      [DONE]      Apr2023  |  ATMCARDSAPRIL20238B7180C64D8C4C0E9DC53416B47F32F5.XLSX  |  ok (29,340 bytes, 13 ZIP entries)
+2026-06-29 11:00:58  INFO      [FETCH]     May2023  (May 2023)
+2026-06-29 11:01:00  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMAY2023DA5FCDE42EAC49DCA5CA96618D5B66DA.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:00  INFO      [DONE]      May2023  |  ATMMAY2023DA5FCDE42EAC49DCA5CA96618D5B66DA.XLSX  |  ok (29,267 bytes, 13 ZIP entries)
+2026-06-29 11:01:02  INFO      [FETCH]     Jun2023  (June 2023)
+2026-06-29 11:01:04  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJUNE20235B987AE67A6F49A6918662DBF8A9E31D.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:04  INFO      [DONE]      Jun2023  |  ATMJUNE20235B987AE67A6F49A6918662DBF8A9E31D.XLSX  |  ok (29,019 bytes, 11 ZIP entries)
+2026-06-29 11:01:05  INFO      [FETCH]     Jul2023  (July 2023)
+2026-06-29 11:01:08  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJULY2023A656B1BC0E5849EC9CA8092193D69B66.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:08  INFO      [DONE]      Jul2023  |  ATMJULY2023A656B1BC0E5849EC9CA8092193D69B66.XLSX  |  ok (29,291 bytes, 13 ZIP entries)
+2026-06-29 11:01:10  INFO      [FETCH]     Aug2023  (August 2023)
+2026-06-29 11:01:12  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAUGUST202319B50E68165143FFA625E49F3E6757D2.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:12  INFO      [DONE]      Aug2023  |  ATMAUGUST202319B50E68165143FFA625E49F3E6757D2.XLSX  |  ok (29,467 bytes, 13 ZIP entries)
+2026-06-29 11:01:13  INFO      [FETCH]     Sep2023  (September 2023)
+2026-06-29 11:01:16  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/CARDSTATISTICSSEP20237F9722FFFD2C4A648A621CB928EE955F.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:16  INFO      [DONE]      Sep2023  |  CARDSTATISTICSSEP20237F9722FFFD2C4A648A621CB928EE955F.XLSX  |  ok (29,224 bytes, 13 ZIP entries)
+2026-06-29 11:01:17  INFO      [FETCH]     Oct2023  (October 2023)
+2026-06-29 11:01:19  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/CARDSTATISTICSOCT233FCD79949CF34355AB25245B3EFE2074.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:19  INFO      [DONE]      Oct2023  |  CARDSTATISTICSOCT233FCD79949CF34355AB25245B3EFE2074.XLSX  |  ok (29,081 bytes, 13 ZIP entries)
+2026-06-29 11:01:21  INFO      [FETCH]     Nov2023  (November 2023)
+2026-06-29 11:01:23  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/CARDSTATISTICSNOV238027AEE4EAC345CB8DE1FBE6AACE7F28.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:23  INFO      [DONE]      Nov2023  |  CARDSTATISTICSNOV238027AEE4EAC345CB8DE1FBE6AACE7F28.XLSX  |  ok (29,027 bytes, 13 ZIP entries)
+2026-06-29 11:01:24  INFO      [FETCH]     Dec2023  (December 2023)
+2026-06-29 11:01:27  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCARDDECEMBER2023FB5BF1EF5FA6424F9BEFA688B5C97B6A.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:27  INFO      [DONE]      Dec2023  |  ATMCARDDECEMBER2023FB5BF1EF5FA6424F9BEFA688B5C97B6A.XLSX  |  ok (29,527 bytes, 13 ZIP entries)
+2026-06-29 11:01:28  INFO      [FETCH]     Jan2024  (January 2024)
+2026-06-29 11:01:30  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJAN2024A9E2477D787A44509449782EE3288B7F.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:30  INFO      [DONE]      Jan2024  |  ATMJAN2024A9E2477D787A44509449782EE3288B7F.XLSX  |  ok (29,926 bytes, 13 ZIP entries)
+2026-06-29 11:01:32  INFO      [FETCH]     Feb2024  (February 2024)
+2026-06-29 11:01:34  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCARDSTATISTICSFEBRUARY202457B7F81FA09D45F1B815AFE8F846DD66.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:34  INFO      [DONE]      Feb2024  |  ATMCARDSTATISTICSFEBRUARY202457B7F81FA09D45F1B815AFE8F846DD66.XLSX  |  ok (30,085 bytes, 13 ZIP entries)
+2026-06-29 11:01:36  INFO      [FETCH]     Mar2024  (March 2024)
+2026-06-29 11:01:38  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMARCH202403D8106C31994EA790C3F5A29575EE6A.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:38  INFO      [DONE]      Mar2024  |  ATMMARCH202403D8106C31994EA790C3F5A29575EE6A.XLSX  |  ok (29,782 bytes, 13 ZIP entries)
+2026-06-29 11:01:40  INFO      [FETCH]     Apr2024  (April 2024)
+2026-06-29 11:01:42  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAPRIL20249C58DB8860BC4B84810C4A190E8231E5.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:42  INFO      [DONE]      Apr2024  |  ATMAPRIL20249C58DB8860BC4B84810C4A190E8231E5.XLSX  |  ok (30,022 bytes, 13 ZIP entries)
+2026-06-29 11:01:43  INFO      [FETCH]     May2024  (May 2024)
+2026-06-29 11:01:46  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMAY2024A8832E32046C4E5D913FC5D956BDDF57.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:46  INFO      [DONE]      May2024  |  ATMMAY2024A8832E32046C4E5D913FC5D956BDDF57.XLSX  |  ok (30,179 bytes, 14 ZIP entries)
+2026-06-29 11:01:48  INFO      [FETCH]     Jun2024  (June 2024)
+2026-06-29 11:01:50  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJUNE20242BE0E594BAE0400EAD41F751AF675046.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:50  INFO      [DONE]      Jun2024  |  ATMJUNE20242BE0E594BAE0400EAD41F751AF675046.XLSX  |  ok (30,259 bytes, 13 ZIP entries)
+2026-06-29 11:01:52  INFO      [FETCH]     Jul2024  (July 2024)
+2026-06-29 11:01:54  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJULY202417221FE0DEB842AD882E7F1D08895B4F.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:54  INFO      [DONE]      Jul2024  |  ATMJULY202417221FE0DEB842AD882E7F1D08895B4F.XLSX  |  ok (30,248 bytes, 13 ZIP entries)
+2026-06-29 11:01:56  INFO      [FETCH]     Aug2024  (August 2024)
+2026-06-29 11:01:58  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAUGUST2024D6D2CC30F44742C9B65FDE9DC2397328.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:01:58  INFO      [DONE]      Aug2024  |  ATMAUGUST2024D6D2CC30F44742C9B65FDE9DC2397328.XLSX  |  ok (30,129 bytes, 13 ZIP entries)
+2026-06-29 11:01:59  INFO      [FETCH]     Sep2024  (September 2024)
+2026-06-29 11:02:01  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMSEPTEMBER2024D5A37F1616A7422F8993C9ADDC479195.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:01  INFO      [DONE]      Sep2024  |  ATMSEPTEMBER2024D5A37F1616A7422F8993C9ADDC479195.XLSX  |  ok (30,447 bytes, 13 ZIP entries)
+2026-06-29 11:02:03  INFO      [FETCH]     Oct2024  (October 2024)
+2026-06-29 11:02:05  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMOCTOBER20246CDDFC7E6BE7495B947FA39FD754E0C9.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:05  INFO      [DONE]      Oct2024  |  ATMOCTOBER20246CDDFC7E6BE7495B947FA39FD754E0C9.XLSX  |  ok (30,422 bytes, 13 ZIP entries)
+2026-06-29 11:02:07  INFO      [FETCH]     Nov2024  (November 2024)
+2026-06-29 11:02:09  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMNOVEMBER20244B5CD28EDD114270ADC008F52CC6B0D7.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:09  INFO      [DONE]      Nov2024  |  ATMNOVEMBER20244B5CD28EDD114270ADC008F52CC6B0D7.XLSX  |  ok (30,298 bytes, 13 ZIP entries)
+2026-06-29 11:02:10  INFO      [FETCH]     Dec2024  (December 2024)
+2026-06-29 11:02:13  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMDECEMBER202438B02CA1A3AC4A2CB0702331BCE9CE34.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:13  INFO      [DONE]      Dec2024  |  ATMDECEMBER202438B02CA1A3AC4A2CB0702331BCE9CE34.XLSX  |  ok (31,321 bytes, 13 ZIP entries)
+2026-06-29 11:02:14  INFO      [FETCH]     Jan2025  (January 2025)
+2026-06-29 11:02:16  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJANUARY2025B1FB692B5934404B883922E995D5FDD4.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:16  INFO      [DONE]      Jan2025  |  ATMJANUARY2025B1FB692B5934404B883922E995D5FDD4.XLSX  |  ok (31,273 bytes, 13 ZIP entries)
+2026-06-29 11:02:18  INFO      [FETCH]     Feb2025  (February 2025)
+2026-06-29 11:02:20  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMFEBRUARY20257E29C21AB6AD4CDFAB6C02CE146FC553.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:20  INFO      [DONE]      Feb2025  |  ATMFEBRUARY20257E29C21AB6AD4CDFAB6C02CE146FC553.XLSX  |  ok (31,257 bytes, 13 ZIP entries)
+2026-06-29 11:02:21  INFO      [FETCH]     Mar2025  (March 2025)
+2026-06-29 11:02:24  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMARCH202530FC885C0DD7498F9F94FA607430F097.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:24  INFO      [DONE]      Mar2025  |  ATMMARCH202530FC885C0DD7498F9F94FA607430F097.XLSX  |  ok (30,856 bytes, 13 ZIP entries)
+2026-06-29 11:02:25  INFO      [FETCH]     Apr2025  (April 2025)
+2026-06-29 11:02:27  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAPRIL25A53BB941D2DD420396BFADA6710AE005.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:27  INFO      [DONE]      Apr2025  |  ATMAPRIL25A53BB941D2DD420396BFADA6710AE005.XLSX  |  ok (29,550 bytes, 13 ZIP entries)
+2026-06-29 11:02:29  INFO      [FETCH]     May2025  (May 2025)
+2026-06-29 11:02:31  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMAY2306202583416DC93AF04D958DBA2EFF4AA94D93.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:31  INFO      [DONE]      May2025  |  ATMMAY2306202583416DC93AF04D958DBA2EFF4AA94D93.XLSX  |  ok (30,798 bytes, 13 ZIP entries)
+2026-06-29 11:02:33  INFO      [FETCH]     Jun2025  (June 2025)
+2026-06-29 11:02:35  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJUNE2025599A531681334E06B9CF942D0E25B921.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:35  INFO      [DONE]      Jun2025  |  ATMJUNE2025599A531681334E06B9CF942D0E25B921.XLSX  |  ok (30,926 bytes, 13 ZIP entries)
+2026-06-29 11:02:36  INFO      [FETCH]     Jul2025  (July 2025)
+2026-06-29 11:02:38  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJULY20259DD80A92103A477A88BEDB6A5DD9F70A.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:38  INFO      [DONE]      Jul2025  |  ATMJULY20259DD80A92103A477A88BEDB6A5DD9F70A.XLSX  |  ok (31,011 bytes, 13 ZIP entries)
+2026-06-29 11:02:40  INFO      [FETCH]     Aug2025  (August 2025)
+2026-06-29 11:02:42  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAUGUST2025FE83AB680ECC4DE48661FF1C2B66C15D.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:42  INFO      [DONE]      Aug2025  |  ATMAUGUST2025FE83AB680ECC4DE48661FF1C2B66C15D.XLSX  |  ok (30,542 bytes, 13 ZIP entries)
+2026-06-29 11:02:43  INFO      [FETCH]     Sep2025  (September 2025)
+2026-06-29 11:02:45  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMSEPTEMBER202541852720BAFD4A8A90E33F89B157583C.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:46  INFO      [DONE]      Sep2025  |  ATMSEPTEMBER202541852720BAFD4A8A90E33F89B157583C.XLSX  |  ok (30,166 bytes, 13 ZIP entries)
+2026-06-29 11:02:47  INFO      [FETCH]     Oct2025  (October 2025)
+2026-06-29 11:02:49  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMOCTOBER202555BCB90087E940BD92477C5AE7A66DE1.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:49  INFO      [DONE]      Oct2025  |  ATMOCTOBER202555BCB90087E940BD92477C5AE7A66DE1.XLSX  |  ok (30,148 bytes, 13 ZIP entries)
+2026-06-29 11:02:51  INFO      [FETCH]     Nov2025  (November 2025)
+2026-06-29 11:02:53  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMOCTOBER20251BB945D4B48243919FC75258A43E822A.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:53  INFO      [DONE]      Nov2025  |  ATMOCTOBER20251BB945D4B48243919FC75258A43E822A.XLSX  |  ok (30,884 bytes, 13 ZIP entries)
+2026-06-29 11:02:54  INFO      [FETCH]     Dec2025  (December 2025)
+2026-06-29 11:02:57  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATM122025010824B80F314664BFB1DA8F17935161.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:02:57  INFO      [DONE]      Dec2025  |  ATM122025010824B80F314664BFB1DA8F17935161.XLSX  |  ok (31,301 bytes, 13 ZIP entries)
+2026-06-29 11:02:58  INFO      [FETCH]     Jan2026  (January 2026)
+2026-06-29 11:03:00  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMJANUARY20269497B2015AF240038E9599C7CDD09CAB.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:03:00  INFO      [DONE]      Jan2026  |  ATMJANUARY20269497B2015AF240038E9599C7CDD09CAB.XLSX  |  ok (30,465 bytes, 13 ZIP entries)
+2026-06-29 11:03:02  INFO      [FETCH]     Feb2026  (February 2026)
+2026-06-29 11:03:04  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMFEBRUARY2026041480995D57437F9DD1D9987E494405.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:03:04  INFO      [DONE]      Feb2026  |  ATMFEBRUARY2026041480995D57437F9DD1D9987E494405.XLSX  |  ok (30,945 bytes, 13 ZIP entries)
+2026-06-29 11:03:05  INFO      [FETCH]     Mar2026  (March 2026)
+2026-06-29 11:03:07  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMARCH20265F48EF7056E84759B802285873DD3FB3.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:03:07  INFO      [DONE]      Mar2026  |  ATMMARCH20265F48EF7056E84759B802285873DD3FB3.XLSX  |  ok (31,579 bytes, 13 ZIP entries)
+2026-06-29 11:03:09  INFO      [FETCH]     Apr2026  (April 2026)
+2026-06-29 11:03:11  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMAPRIL20265AF3EE208AF746979B772EED805CDCA8.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:03:11  INFO      [DONE]      Apr2026  |  ATMAPRIL20265AF3EE208AF746979B772EED805CDCA8.XLSX  |  ok (30,141 bytes, 13 ZIP entries)
+2026-06-29 11:03:12  INFO      [FETCH]     May2026  (May 2026)
+2026-06-29 11:03:14  INFO          -> https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX  [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet]
+2026-06-29 11:03:14  INFO      [DONE]      May2026  |  ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX  |  ok (29,802 bytes, 13 ZIP entries)
+2026-06-29 11:03:16  INFO      ====================================================================
+2026-06-29 11:03:16  INFO      Run complete.
+2026-06-29 11:03:16  INFO        Downloaded   : 53
+2026-06-29 11:03:16  INFO        Skipped      : 0  (already on disk, valid)
+2026-06-29 11:03:16  INFO        Unavailable  : 0  (not yet published by RBI)
+2026-06-29 11:03:16  INFO        Failed       : 0  (network / validation error)
+2026-06-29 11:03:16  INFO      Manifest       : download_manifest.json
+2026-06-29 11:03:16  INFO      ====================================================================
+2026-06-29 11:03:37  INFO      ====================================================================
+2026-06-29 11:03:37  INFO      RBI Bank-wise ATM/POS/Card Statistics  |  Bulk downloader
+2026-06-29 11:03:37  INFO      Range    : Jan 2022  to  May 2026  (53 months)
+2026-06-29 11:03:37  INFO      Output   : C:\Users\HP\Downloads\rbi\rbi-analytics\data\raw
+2026-06-29 11:03:37  INFO      Manifest : C:\Users\HP\Downloads\rbi\rbi-analytics\download_manifest.json
+2026-06-29 11:03:37  INFO      Log      : C:\Users\HP\Downloads\rbi\rbi-analytics\download_rbi_data.log
+2026-06-29 11:03:37  INFO      ====================================================================
+2026-06-29 11:03:37  INFO      [SKIP]      Jan2022  (ATM2022JANUARY1C73A4D5438C48959894AEC2DA8AB3C5.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Feb2022  (ATMFEBRUARY2022032DBE15C26844218E873BE29E764862.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Mar2022  (ATMCARDSTATISTICSM202238D403B4F64C4257B7FB8542E1058924.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Apr2022  (ATMAICSAPRIL2022DCE60947F453408BB0B9B12FC25B4FB3.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      May2022  (ATM24062022B1682B16A8DE46F9A4EF93B1A45F4483.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jun2022  (ATMJUNE2022609740452711440CA003589C4F9CA184.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jul2022  (ATMJULY20224C14FCD4FB824FF88D5F00BD92FF64C7.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Aug2022  (ATMAUGUST20222A25E249961C42F5B5AD54F25F2FC9FD.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Sep2022  (ATMSEPT2022757FCD4121974841840DF3A80AA9B5F0.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Oct2022  (ATMOCTOBER202268A5EE9DC3C8404D931EEED487A22380.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Nov2022  (ATMNOVEMBER202258C819A62B7A4E62A5CD18B89722B406.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Dec2022  (ATMDECEMBER2022CFA6547F8B7F4CAD9711F84B0FDA47B4.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jan2023  (01ATM202390AF58B0729E4A70A0665091361E142A.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Feb2023  (ATMCARDSFEBRUARY23338AEF0694164CA3A9699D81995BBD86.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Mar2023  (ATMCARDSMARCH2326696F4AA2574B6FBA44619F2E06D710.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Apr2023  (ATMCARDSAPRIL20238B7180C64D8C4C0E9DC53416B47F32F5.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      May2023  (ATMMAY2023DA5FCDE42EAC49DCA5CA96618D5B66DA.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jun2023  (ATMJUNE20235B987AE67A6F49A6918662DBF8A9E31D.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jul2023  (ATMJULY2023A656B1BC0E5849EC9CA8092193D69B66.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Aug2023  (ATMAUGUST202319B50E68165143FFA625E49F3E6757D2.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Sep2023  (CARDSTATISTICSSEP20237F9722FFFD2C4A648A621CB928EE955F.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Oct2023  (CARDSTATISTICSOCT233FCD79949CF34355AB25245B3EFE2074.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Nov2023  (CARDSTATISTICSNOV238027AEE4EAC345CB8DE1FBE6AACE7F28.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Dec2023  (ATMCARDDECEMBER2023FB5BF1EF5FA6424F9BEFA688B5C97B6A.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jan2024  (ATMJAN2024A9E2477D787A44509449782EE3288B7F.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Feb2024  (ATMCARDSTATISTICSFEBRUARY202457B7F81FA09D45F1B815AFE8F846DD66.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Mar2024  (ATMMARCH202403D8106C31994EA790C3F5A29575EE6A.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Apr2024  (ATMAPRIL20249C58DB8860BC4B84810C4A190E8231E5.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      May2024  (ATMMAY2024A8832E32046C4E5D913FC5D956BDDF57.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jun2024  (ATMJUNE20242BE0E594BAE0400EAD41F751AF675046.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jul2024  (ATMJULY202417221FE0DEB842AD882E7F1D08895B4F.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Aug2024  (ATMAUGUST2024D6D2CC30F44742C9B65FDE9DC2397328.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Sep2024  (ATMSEPTEMBER2024D5A37F1616A7422F8993C9ADDC479195.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Oct2024  (ATMOCTOBER20246CDDFC7E6BE7495B947FA39FD754E0C9.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Nov2024  (ATMNOVEMBER20244B5CD28EDD114270ADC008F52CC6B0D7.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Dec2024  (ATMDECEMBER202438B02CA1A3AC4A2CB0702331BCE9CE34.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jan2025  (ATMJANUARY2025B1FB692B5934404B883922E995D5FDD4.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Feb2025  (ATMFEBRUARY20257E29C21AB6AD4CDFAB6C02CE146FC553.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Mar2025  (ATMMARCH202530FC885C0DD7498F9F94FA607430F097.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Apr2025  (ATMAPRIL25A53BB941D2DD420396BFADA6710AE005.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      May2025  (ATMMAY2306202583416DC93AF04D958DBA2EFF4AA94D93.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jun2025  (ATMJUNE2025599A531681334E06B9CF942D0E25B921.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jul2025  (ATMJULY20259DD80A92103A477A88BEDB6A5DD9F70A.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Aug2025  (ATMAUGUST2025FE83AB680ECC4DE48661FF1C2B66C15D.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Sep2025  (ATMSEPTEMBER202541852720BAFD4A8A90E33F89B157583C.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Oct2025  (ATMOCTOBER202555BCB90087E940BD92477C5AE7A66DE1.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Nov2025  (ATMOCTOBER20251BB945D4B48243919FC75258A43E822A.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Dec2025  (ATM122025010824B80F314664BFB1DA8F17935161.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Jan2026  (ATMJANUARY20269497B2015AF240038E9599C7CDD09CAB.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Feb2026  (ATMFEBRUARY2026041480995D57437F9DD1D9987E494405.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Mar2026  (ATMMARCH20265F48EF7056E84759B802285873DD3FB3.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      Apr2026  (ATMAPRIL20265AF3EE208AF746979B772EED805CDCA8.XLSX)
+2026-06-29 11:03:37  INFO      [SKIP]      May2026  (ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX)
+2026-06-29 11:03:37  INFO      ====================================================================
+2026-06-29 11:03:37  INFO      Run complete.
+2026-06-29 11:03:37  INFO        Downloaded   : 0
+2026-06-29 11:03:37  INFO        Skipped      : 53  (already on disk, valid)
+2026-06-29 11:03:37  INFO        Unavailable  : 0  (not yet published by RBI)
+2026-06-29 11:03:37  INFO        Failed       : 0  (network / validation error)
+2026-06-29 11:03:37  INFO      Manifest       : download_manifest.json
+2026-06-29 11:03:37  INFO      ====================================================================
+2026-06-29 11:04:06  INFO      ====================================================================
+2026-06-29 11:04:06  INFO      RBI Bank-wise ATM/POS/Card Statistics  |  Bulk downloader
+2026-06-29 11:04:06  INFO      Range    : Jan 2022  to  May 2026  (53 months)
+2026-06-29 11:04:06  INFO      Output   : C:\Users\HP\Downloads\rbi\rbi-analytics\data\raw
+2026-06-29 11:04:06  INFO      Manifest : C:\Users\HP\Downloads\rbi\rbi-analytics\download_manifest.json
+2026-06-29 11:04:06  INFO      Log      : C:\Users\HP\Downloads\rbi\rbi-analytics\download_rbi_data.log
+2026-06-29 11:04:06  INFO      ====================================================================
+2026-06-29 11:04:06  INFO      Revalidate mode: checking all manifest entries...
+2026-06-29 11:04:06  INFO        [OK] Jan2022  — ok (21,275 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Feb2022  — ok (23,921 bytes, 15 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Mar2022  — ok (27,968 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Apr2022  — ok (28,358 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] May2022  — ok (28,253 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jun2022  — ok (28,240 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jul2022  — ok (49,533 bytes, 15 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Aug2022  — ok (49,972 bytes, 15 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Sep2022  — ok (27,977 bytes, 12 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Oct2022  — ok (28,965 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Nov2022  — ok (29,506 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Dec2022  — ok (29,589 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jan2023  — ok (29,427 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Feb2023  — ok (29,550 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Mar2023  — ok (29,565 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Apr2023  — ok (29,340 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] May2023  — ok (29,267 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jun2023  — ok (29,019 bytes, 11 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jul2023  — ok (29,291 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Aug2023  — ok (29,467 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Sep2023  — ok (29,224 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Oct2023  — ok (29,081 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Nov2023  — ok (29,027 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Dec2023  — ok (29,527 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jan2024  — ok (29,926 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Feb2024  — ok (30,085 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Mar2024  — ok (29,782 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Apr2024  — ok (30,022 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] May2024  — ok (30,179 bytes, 14 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jun2024  — ok (30,259 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jul2024  — ok (30,248 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Aug2024  — ok (30,129 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Sep2024  — ok (30,447 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Oct2024  — ok (30,422 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Nov2024  — ok (30,298 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Dec2024  — ok (31,321 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jan2025  — ok (31,273 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Feb2025  — ok (31,257 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Mar2025  — ok (30,856 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Apr2025  — ok (29,550 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] May2025  — ok (30,798 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jun2025  — ok (30,926 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jul2025  — ok (31,011 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Aug2025  — ok (30,542 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Sep2025  — ok (30,166 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Oct2025  — ok (30,148 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Nov2025  — ok (30,884 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Dec2025  — ok (31,301 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Jan2026  — ok (30,465 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Feb2026  — ok (30,945 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Mar2026  — ok (31,579 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] Apr2026  — ok (30,141 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO        [OK] May2026  — ok (29,802 bytes, 13 ZIP entries)
+2026-06-29 11:04:06  INFO      Revalidation complete.  {'total': 53, 'valid': 53, 'invalid': 0}
+2026-06-29 11:04:10  INFO      ====================================================================
+2026-06-29 11:04:10  INFO      RBI Bank-wise ATM/POS/Card Statistics  |  Bulk downloader
+2026-06-29 11:04:10  INFO      Range    : Jan 2022  to  May 2026  (53 months)
+2026-06-29 11:04:10  INFO      Output   : C:\Users\HP\Downloads\rbi\rbi-analytics\data\raw
+2026-06-29 11:04:10  INFO      Manifest : C:\Users\HP\Downloads\rbi\rbi-analytics\download_manifest.json
+2026-06-29 11:04:10  INFO      Log      : C:\Users\HP\Downloads\rbi\rbi-analytics\download_rbi_data.log
+2026-06-29 11:04:10  INFO      ====================================================================
+2026-06-29 11:04:10  INFO      Revalidate mode: checking all manifest entries...
+2026-06-29 11:04:10  INFO        [OK] Jan2022  — ok (21,275 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Feb2022  — ok (23,921 bytes, 15 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Mar2022  — ok (27,968 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Apr2022  — ok (28,358 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] May2022  — ok (28,253 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jun2022  — ok (28,240 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jul2022  — ok (49,533 bytes, 15 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Aug2022  — ok (49,972 bytes, 15 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Sep2022  — ok (27,977 bytes, 12 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Oct2022  — ok (28,965 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Nov2022  — ok (29,506 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Dec2022  — ok (29,589 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jan2023  — ok (29,427 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Feb2023  — ok (29,550 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Mar2023  — ok (29,565 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Apr2023  — ok (29,340 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] May2023  — ok (29,267 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jun2023  — ok (29,019 bytes, 11 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jul2023  — ok (29,291 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Aug2023  — ok (29,467 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Sep2023  — ok (29,224 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Oct2023  — ok (29,081 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Nov2023  — ok (29,027 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Dec2023  — ok (29,527 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jan2024  — ok (29,926 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Feb2024  — ok (30,085 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Mar2024  — ok (29,782 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Apr2024  — ok (30,022 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] May2024  — ok (30,179 bytes, 14 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jun2024  — ok (30,259 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jul2024  — ok (30,248 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Aug2024  — ok (30,129 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Sep2024  — ok (30,447 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Oct2024  — ok (30,422 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Nov2024  — ok (30,298 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Dec2024  — ok (31,321 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jan2025  — ok (31,273 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Feb2025  — ok (31,257 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Mar2025  — ok (30,856 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Apr2025  — ok (29,550 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] May2025  — ok (30,798 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jun2025  — ok (30,926 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jul2025  — ok (31,011 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Aug2025  — ok (30,542 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Sep2025  — ok (30,166 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Oct2025  — ok (30,148 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Nov2025  — ok (30,884 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Dec2025  — ok (31,301 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Jan2026  — ok (30,465 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Feb2026  — ok (30,945 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Mar2026  — ok (31,579 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] Apr2026  — ok (30,141 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO        [OK] May2026  — ok (29,802 bytes, 13 ZIP entries)
+2026-06-29 11:04:10  INFO      Revalidation complete.  {'total': 53, 'valid': 53, 'invalid': 0}

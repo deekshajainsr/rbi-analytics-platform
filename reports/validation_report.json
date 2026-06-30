@@ -1,0 +1,1591 @@
+{
+  "report_metadata": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-29T10:12:22.339020+00:00",
+    "master_file": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\master\\master_bank_statistics.parquet",
+    "analytics_dir": "C:\\Users\\HP\\Downloads\\rbi\\rbi-analytics\\data\\analytics",
+    "skipped": []
+  },
+  "summary": {
+    "overall_result": "PASS",
+    "total_checks": 105,
+    "passed": 105,
+    "failed_critical": 0,
+    "warnings": 0
+  },
+  "validators": {
+    "integrity": {
+      "validator": "integrity",
+      "passed": true,
+      "total_checks": 15,
+      "passed_checks": 15,
+      "failed_critical": 0,
+      "failed_warnings": 0,
+      "checks": [
+        {
+          "name": "duplicate_bank_months",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "No duplicate (bank, year, month) rows",
+          "details": {
+            "duplicate_groups": 0,
+            "duplicate_rows": 0
+          }
+        },
+        {
+          "name": "non_negative_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_cc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_vol': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_dc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_vol': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_cc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_val_lakh': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_dc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_val_lakh': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_atm_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'atm_txn_vol': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_pos_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'pos_txn_vol': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        },
+        {
+          "name": "non_negative_pos_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'pos_txn_val_lakh': all values non-negative",
+          "details": {
+            "negative_count": 0
+          }
+        }
+      ]
+    },
+    "kpi": {
+      "validator": "kpi",
+      "passed": true,
+      "total_checks": 16,
+      "passed_checks": 16,
+      "failed_critical": 0,
+      "failed_warnings": 0,
+      "checks": [
+        {
+          "name": "kpi_month_coverage",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "Month coverage matches: 53 months",
+          "details": {
+            "master_months": 53,
+            "kpi_months": 53
+          }
+        },
+        {
+          "name": "kpi_total_banks",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "total_banks correct for all 53 months",
+          "details": {
+            "months_checked": 53
+          }
+        },
+        {
+          "name": "kpi_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_total_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_credit_cards': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_total_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_debit_cards': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_cc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_vol': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_dc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_vol': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_cc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_val_lakh': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_relative_diff": 2.641565066954582e-16
+          }
+        },
+        {
+          "name": "kpi_dc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_val_lakh': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_relative_diff": 2.2181219347461573e-16
+          }
+        },
+        {
+          "name": "kpi_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_relative_diff": 1.729255809511668e-16
+          }
+        },
+        {
+          "name": "kpi_atm_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'atm_txn_vol': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_pos_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'pos_txn_vol': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_absolute_diff": 0.0
+          }
+        },
+        {
+          "name": "kpi_pos_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'pos_txn_val_lakh': matches master for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_relative_diff": 2.341567225113799e-16
+          }
+        }
+      ]
+    },
+    "market_share": {
+      "validator": "market_share",
+      "passed": true,
+      "total_checks": 10,
+      "passed_checks": 10,
+      "failed_critical": 0,
+      "failed_warnings": 0,
+      "checks": [
+        {
+          "name": "share_sum_atm_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'atm_share_pct': monthly sums all equal 100% (max dev=2.84e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 2.842170943040401e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_pos_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'pos_share_pct': monthly sums all equal 100% (max dev=4.26e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 4.263256414560601e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_credit_card_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_card_share_pct': monthly sums all equal 100% (max dev=5.68e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 5.684341886080802e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_debit_card_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_card_share_pct': monthly sums all equal 100% (max dev=4.26e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 4.263256414560601e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_total_card_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_card_share_pct': monthly sums all equal 100% (max dev=4.26e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 4.263256414560601e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_txn_vol_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'txn_vol_share_pct': monthly sums all equal 100% (max dev=4.26e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 4.263256414560601e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_txn_val_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'txn_val_share_pct': monthly sums all equal 100% (max dev=7.11e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 7.105427357601002e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_atm_txn_vol_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'atm_txn_vol_share_pct': monthly sums all equal 100% (max dev=4.26e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 4.263256414560601e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_sum_pos_txn_vol_share_pct",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'pos_txn_vol_share_pct': monthly sums all equal 100% (max dev=4.26e-14)",
+          "details": {
+            "months_checked": 53,
+            "max_deviation_from_100": 4.263256414560601e-14,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "share_values_in_range",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "All individual share values are within [0, 100]",
+          "details": {
+            "out_of_bounds_count": 0
+          }
+        }
+      ]
+    },
+    "growth": {
+      "validator": "growth",
+      "passed": true,
+      "total_checks": 22,
+      "passed_checks": 22,
+      "failed_critical": 0,
+      "failed_warnings": 0,
+      "checks": [
+        {
+          "name": "growth_mom_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm' MOM: 2498 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2498,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos' MOM: 1744 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1744,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards' MOM: 1864 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1864,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards' MOM: 3047 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3047,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards' MOM: 3150 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3150,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_cc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_vol' MOM: 1859 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1859,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_dc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_vol' MOM: 3051 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3051,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol' MOM: 3154 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3154,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_cc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_val_lakh' MOM: 1859 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1859,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_dc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_val_lakh' MOM: 3052 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3052,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_mom_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh' MOM: 3155 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3155,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm' YOY: 1970 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1970,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos' YOY: 1388 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1388,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards' YOY: 1422 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1422,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards' YOY: 2365 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2365,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards' YOY: 2446 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2446,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_cc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_vol' YOY: 1421 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1421,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_dc_total_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_vol' YOY: 2369 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2369,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol' YOY: 2450 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2450,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_cc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_total_val_lakh' YOY: 1421 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1421,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_dc_total_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_total_val_lakh' YOY: 2370 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2370,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        },
+        {
+          "name": "growth_yoy_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh' YOY: 2451 values correct (max diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2451,
+            "max_abs_diff": 0.0,
+            "tolerance": 0.0001
+          }
+        }
+      ]
+    },
+    "rankings": {
+      "validator": "rankings",
+      "passed": true,
+      "total_checks": 28,
+      "passed_checks": 28,
+      "failed_critical": 0,
+      "failed_warnings": 0,
+      "checks": [
+        {
+          "name": "latest_top10_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "total_atm",
+            "stored_rank1": [
+              64970.0
+            ],
+            "recomputed_rank1": [
+              64970
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "BANK OF INDIA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "INDIAN BANK",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "BANK OF INDIA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "INDIAN BANK",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_top10_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "total_pos",
+            "stored_rank1": [
+              2762942.0
+            ],
+            "recomputed_rank1": [
+              2762942
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANDHAN BANK LTD",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "INDUSIND BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "RBL BANK LTD",
+              "STATE BANK OF INDIA",
+              "YES BANK LTD"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANDHAN BANK LTD",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "INDUSIND BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "RBL BANK LTD",
+              "STATE BANK OF INDIA",
+              "YES BANK LTD"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_top10_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "credit_cards",
+            "stored_rank1": [
+              26583337.0
+            ],
+            "recomputed_rank1": [
+              26583337
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "IDFC FIRST BANK LTD",
+              "INDUSIND BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "RBL BANK LTD",
+              "STATE BANK OF INDIA",
+              "YES BANK LTD"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "IDFC FIRST BANK LTD",
+              "INDUSIND BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "RBL BANK LTD",
+              "STATE BANK OF INDIA",
+              "YES BANK LTD"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_top10_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "debit_cards",
+            "stored_rank1": [
+              254502283.0
+            ],
+            "recomputed_rank1": [
+              254502283
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "BANK OF INDIA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "INDIAN BANK",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "BANK OF INDIA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "INDIAN BANK",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_top10_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "total_cards",
+            "stored_rank1": [
+              276921166.0
+            ],
+            "recomputed_rank1": [
+              276921166
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "BANK OF INDIA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "BANK OF INDIA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_top10_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "total_txn_vol",
+            "stored_rank1": [
+              276022779.0
+            ],
+            "recomputed_rank1": [
+              276022779
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "CANARA BANK",
+              "FEDERAL BANK LTD",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "CANARA BANK",
+              "FEDERAL BANK LTD",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_top10_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh' top-10 (latest): correct",
+          "details": {
+            "rank_type": "top",
+            "metric": "total_txn_val_lakh",
+            "stored_rank1": [
+              12704242.0624686
+            ],
+            "recomputed_rank1": [
+              12704242.0624686
+            ],
+            "stored_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "INDIAN BANK",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "recomputed_banks": [
+              "AXIS BANK LTD",
+              "BANK OF BARODA",
+              "CANARA BANK",
+              "HDFC BANK LTD",
+              "ICICI BANK LTD",
+              "INDIAN BANK",
+              "KOTAK MAHINDRA BANK LTD",
+              "PUNJAB NATIONAL BANK",
+              "STATE BANK OF INDIA",
+              "UNION BANK OF INDIA"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "total_atm",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0
+            ],
+            "stored_banks": [
+              "AIRTEL PAYMENTS BANK",
+              "AMERICAN EXPRESS BANKING CORPORATION",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "CITI BANK",
+              "FINO PAYMENTS BANK",
+              "INDIA POST PAYMENTS BANK",
+              "JIO PAYMENTS BANK",
+              "KOOKMIN BANK"
+            ],
+            "recomputed_banks": [
+              "AIRTEL PAYMENTS BANK",
+              "AMERICAN EXPRESS BANKING CORPORATION",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "CITI BANK",
+              "FINO PAYMENTS BANK",
+              "INDIA POST PAYMENTS BANK",
+              "JIO PAYMENTS BANK",
+              "KOOKMIN BANK"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "total_pos",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0
+            ],
+            "stored_banks": [
+              "AIRTEL PAYMENTS BANK",
+              "AU SMALL FINANCE BANK LTD",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "CAPITAL SMALL FINANCE BANK LTD",
+              "CITI BANK",
+              "CSB BANK LTD",
+              "DCB BANK LTD",
+              "DEUTSCHE BANK LTD"
+            ],
+            "recomputed_banks": [
+              "AIRTEL PAYMENTS BANK",
+              "AU SMALL FINANCE BANK LTD",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "CAPITAL SMALL FINANCE BANK LTD",
+              "CITI BANK",
+              "CSB BANK LTD",
+              "DCB BANK LTD",
+              "DEUTSCHE BANK LTD"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "credit_cards",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0
+            ],
+            "stored_banks": [
+              "AIRTEL PAYMENTS BANK",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BANK OF MAHARASHTRA",
+              "BARCLAYS BANK PLC",
+              "CAPITAL SMALL FINANCE BANK LTD",
+              "CENTRAL BANK OF INDIA",
+              "DEUTSCHE BANK LTD",
+              "DOHA BANK Q.P.S.C",
+              "FINO PAYMENTS BANK"
+            ],
+            "recomputed_banks": [
+              "AIRTEL PAYMENTS BANK",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BANK OF MAHARASHTRA",
+              "BARCLAYS BANK PLC",
+              "CAPITAL SMALL FINANCE BANK LTD",
+              "CENTRAL BANK OF INDIA",
+              "DEUTSCHE BANK LTD",
+              "DOHA BANK Q.P.S.C",
+              "FINO PAYMENTS BANK"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "debit_cards",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0
+            ],
+            "stored_banks": [
+              "AMERICAN EXPRESS BANKING CORPORATION",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "CITI BANK",
+              "DOHA BANK Q.P.S.C",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "recomputed_banks": [
+              "AMERICAN EXPRESS BANKING CORPORATION",
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "CITI BANK",
+              "DOHA BANK Q.P.S.C",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "total_cards",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0
+            ],
+            "stored_banks": [
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "DEUTSCHE BANK LTD",
+              "DOHA BANK Q.P.S.C",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "NAINITAL BANK LTD",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "recomputed_banks": [
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "DEUTSCHE BANK LTD",
+              "DOHA BANK Q.P.S.C",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "NAINITAL BANK LTD",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "total_txn_vol",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0
+            ],
+            "stored_banks": [
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "DEUTSCHE BANK LTD",
+              "DOHA BANK Q.P.S.C",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "SURYODAY SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "recomputed_banks": [
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "DEUTSCHE BANK LTD",
+              "DOHA BANK Q.P.S.C",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "SURYODAY SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "latest_bottom10_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh' bottom-10 (latest): correct",
+          "details": {
+            "rank_type": "bottom",
+            "metric": "total_txn_val_lakh",
+            "stored_rank1": [
+              0.0
+            ],
+            "recomputed_rank1": [
+              0.0
+            ],
+            "stored_banks": [
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "DOHA BANK Q.P.S.C",
+              "INDIA POST PAYMENTS BANK",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "SURYODAY SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "recomputed_banks": [
+              "BANK OF AMERICA",
+              "BANK OF BAHRAIN & KUWAIT B.S.C",
+              "BARCLAYS BANK PLC",
+              "DOHA BANK Q.P.S.C",
+              "INDIA POST PAYMENTS BANK",
+              "KEB HANA BANK",
+              "KOOKMIN BANK",
+              "SHIVALIK SMALL FINANCE BANK LTD",
+              "SURYODAY SMALL FINANCE BANK LTD",
+              "WOORI BANK"
+            ],
+            "extra_banks_in_stored": []
+          }
+        },
+        {
+          "name": "monthly_top_rank1_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_total_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_atm' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_top_rank1_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_total_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_pos' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_top_rank1_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_credit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_top_rank1_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_debit_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_top_rank1_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_total_cards",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_cards' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_top_rank1_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_total_txn_vol",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_vol' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_top_rank1_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh' top rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        },
+        {
+          "name": "monthly_bottom_rank1_total_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'total_txn_val_lakh' bottom rank-1: correct for all 53 months",
+          "details": {
+            "months_checked": 53,
+            "max_diff": 0.0
+          }
+        }
+      ]
+    },
+    "productivity": {
+      "validator": "productivity",
+      "passed": true,
+      "total_checks": 14,
+      "passed_checks": 14,
+      "failed_critical": 0,
+      "failed_warnings": 0,
+      "checks": [
+        {
+          "name": "productivity_txn_per_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'txn_per_atm': 2546 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2546,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_txn_per_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'txn_per_pos': 1777 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1777,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_cc_txn_per_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_txn_per_atm': 2546 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2546,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_dc_txn_per_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_txn_per_atm': 2546 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2546,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_cc_txn_per_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cc_txn_per_pos': 1777 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1777,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_dc_txn_per_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'dc_txn_per_pos': 1777 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1777,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_cards_per_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cards_per_atm': 2546 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2546,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_cards_per_pos",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'cards_per_pos': 1777 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1777,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_credit_cards_per_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'credit_cards_per_atm': 2546 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2546,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_debit_cards_per_atm",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'debit_cards_per_atm': 2546 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 2546,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_avg_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'avg_txn_val_lakh': 3218 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3218,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_avg_cc_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'avg_cc_txn_val_lakh': 1899 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 1899,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_avg_dc_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'avg_dc_txn_val_lakh': 3113 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3113,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        },
+        {
+          "name": "productivity_avg_pos_txn_val_lakh",
+          "passed": true,
+          "severity": "CRITICAL",
+          "message": "'avg_pos_txn_val_lakh': 3151 values correct (max rel diff=0.00e+00)",
+          "details": {
+            "rows_compared": 3151,
+            "max_relative_diff": 0.0,
+            "tolerance": 1e-06
+          }
+        }
+      ]
+    }
+  }
+}

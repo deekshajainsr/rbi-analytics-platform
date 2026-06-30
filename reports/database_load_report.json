@@ -1,0 +1,96 @@
+{
+  "overall": "PASS",
+  "tables_loaded": 8,
+  "tables_failed": 0,
+  "total_duration_s": 16.85,
+  "tables": [
+    {
+      "table": "master_bank_statistics",
+      "parquet_rows": 5033,
+      "rows_skipped": 1,
+      "rows_attempted": 3297,
+      "rows_upserted": 3297,
+      "db_count_after": 3297,
+      "duration_seconds": 2.42,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "kpi_summary",
+      "parquet_rows": 318,
+      "rows_skipped": 0,
+      "rows_attempted": 318,
+      "rows_upserted": 318,
+      "db_count_after": 318,
+      "duration_seconds": 0.1,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "market_share",
+      "parquet_rows": 3298,
+      "rows_skipped": 1,
+      "rows_attempted": 3297,
+      "rows_upserted": 3297,
+      "db_count_after": 3297,
+      "duration_seconds": 0.66,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "growth_periodic",
+      "parquet_rows": 4024,
+      "rows_skipped": 1,
+      "rows_attempted": 3297,
+      "rows_upserted": 3297,
+      "db_count_after": 3297,
+      "duration_seconds": 2.29,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "growth_cagr",
+      "parquet_rows": 4024,
+      "rows_skipped": 11,
+      "rows_attempted": 715,
+      "rows_upserted": 715,
+      "db_count_after": 715,
+      "duration_seconds": 0.09,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "productivity",
+      "parquet_rows": 3298,
+      "rows_skipped": 1,
+      "rows_attempted": 3297,
+      "rows_upserted": 3297,
+      "db_count_after": 3297,
+      "duration_seconds": 0.93,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "rankings",
+      "parquet_rows": 7670,
+      "rows_skipped": 0,
+      "rows_attempted": 7670,
+      "rows_upserted": 7670,
+      "db_count_after": 7670,
+      "duration_seconds": 1.45,
+      "validation": "PASS",
+      "error": null
+    },
+    {
+      "table": "trend_data",
+      "parquet_rows": 50622,
+      "rows_skipped": 0,
+      "rows_attempted": 50622,
+      "rows_upserted": 50622,
+      "db_count_after": 50622,
+      "duration_seconds": 8.91,
+      "validation": "PASS",
+      "error": null
+    }
+  ]
+}

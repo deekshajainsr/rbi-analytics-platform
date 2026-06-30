@@ -1,0 +1,48 @@
+2026-06-29 15:42:15  INFO      [build_master_dataset]  ======================================================================
+2026-06-29 15:42:15  INFO      [build_master_dataset]  RBI Master Dataset Builder  |  v1.0.0
+2026-06-29 15:42:15  INFO      [build_master_dataset]    Cleaned dir    : C:\Users\HP\Downloads\rbi\rbi-analytics\data\cleaned
+2026-06-29 15:42:15  INFO      [build_master_dataset]    Output dir     : C:\Users\HP\Downloads\rbi\rbi-analytics\data\master
+2026-06-29 15:42:15  INFO      [build_master_dataset]    Crosswalk CSV  : C:\Users\HP\Downloads\rbi\rbi-analytics\config\bank_crosswalk.csv
+2026-06-29 15:42:15  INFO      [build_master_dataset]    Categories CSV : C:\Users\HP\Downloads\rbi\rbi-analytics\config\bank_categories.csv
+2026-06-29 15:42:15  INFO      [build_master_dataset]    Report dir     : C:\Users\HP\Downloads\rbi\rbi-analytics\reports
+2026-06-29 15:42:15  INFO      [build_master_dataset]  ======================================================================
+2026-06-29 15:42:15  INFO      [build_master_dataset]  Building master dataset...
+2026-06-29 15:42:15  INFO      [analytics.master_dataset.builder]  Found 53 Parquet source files
+2026-06-29 15:42:15  INFO      [analytics.master_dataset.builder]  Concatenating 53 frames...
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.builder]  Master DataFrame: 5033 rows × 40 columns
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.builder]  Applying bank merger crosswalk...
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.builder]    Crosswalk: 18 entries  |  18 unique banks mapped  |  165 rows updated
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.builder]  Assigning bank categories...
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.builder]    Categories: 65 banks categorized  |  0 unknown
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.builder]  Running integrity checks...
+2026-06-29 15:42:16  WARNING   [analytics.master_dataset.integrity]  master: integrity issues — duplicates=0  banks_with_gaps=9
+2026-06-29 15:42:16  INFO      [build_master_dataset]  Exporting master dataset...
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.exporter]  Parquet written: C:\Users\HP\Downloads\rbi\rbi-analytics\data\master\master_bank_statistics.parquet  (311.7 KB)
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.exporter]  CSV written: C:\Users\HP\Downloads\rbi\rbi-analytics\data\master\master_bank_statistics.csv  (1232.7 KB)
+2026-06-29 15:42:16  INFO      [analytics.master_dataset.exporter]  master: exported 5033 rows × 47 columns
+2026-06-29 15:42:16  INFO      [build_master_dataset]  Writing master_dataset_report.json...
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Written: C:\Users\HP\Downloads\rbi\rbi-analytics\reports\master_dataset_report.json
+2026-06-29 15:42:16  INFO      [build_master_dataset]  ======================================================================
+2026-06-29 15:42:16  INFO      [build_master_dataset]  MASTER DATASET SUMMARY
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Source files      : 53
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Total rows        : 5033
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Bank rows         : 3298
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Unique banks      : 65
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Date range        : 2022-01 -> 2026-05
+2026-06-29 15:42:16  INFO      [build_master_dataset]  
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Bank categories (unique banks per category):
+2026-06-29 15:42:16  INFO      [build_master_dataset]      Foreign                    13 bank(s)
+2026-06-29 15:42:16  INFO      [build_master_dataset]      Payments Bank              6 bank(s)
+2026-06-29 15:42:16  INFO      [build_master_dataset]      Private Sector             22 bank(s)
+2026-06-29 15:42:16  INFO      [build_master_dataset]      Public Sector              12 bank(s)
+2026-06-29 15:42:16  INFO      [build_master_dataset]      Small Finance Bank         12 bank(s)
+2026-06-29 15:42:16  INFO      [build_master_dataset]  
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Merger crosswalk  : 18 entries  |  18 banks mapped  |  165 rows updated
+2026-06-29 15:42:16  INFO      [build_master_dataset]  
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Duplicate check   : PASSED
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Coverage check    : 3445 bank-months expected  |  3297 actual  |  9 bank(s) with gaps
+2026-06-29 15:42:16  INFO      [build_master_dataset]  
+2026-06-29 15:42:16  INFO      [build_master_dataset]    Parquet : C:\Users\HP\Downloads\rbi\rbi-analytics\data\master\master_bank_statistics.parquet  (311.7 KB)
+2026-06-29 15:42:16  INFO      [build_master_dataset]    CSV     : C:\Users\HP\Downloads\rbi\rbi-analytics\data\master\master_bank_statistics.csv  (1232.7 KB)
+2026-06-29 15:42:16  INFO      [build_master_dataset]  ======================================================================
+2026-06-29 15:42:16  INFO      [build_master_dataset]  Master dataset log: C:\Users\HP\Downloads\rbi\rbi-analytics\logs\master_dataset.log

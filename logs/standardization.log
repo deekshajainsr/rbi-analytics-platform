@@ -1,0 +1,86 @@
+2026-06-29 12:01:43  INFO      [standardize_schema]  ======================================================================
+2026-06-29 12:01:43  INFO      [standardize_schema]  RBI Schema Standardization  |  v1.0.0
+2026-06-29 12:01:43  INFO      [standardize_schema]    Schema report : C:\Users\HP\Downloads\rbi\rbi-analytics\reports\schema_report.json
+2026-06-29 12:01:43  INFO      [standardize_schema]    Data dir      : C:\Users\HP\Downloads\rbi\rbi-analytics\data\raw
+2026-06-29 12:01:43  INFO      [standardize_schema]    YAML path     : C:\Users\HP\Downloads\rbi\rbi-analytics\config\schema_mapping.yaml
+2026-06-29 12:01:43  INFO      [standardize_schema]    Report dir    : C:\Users\HP\Downloads\rbi\rbi-analytics\reports
+2026-06-29 12:01:43  INFO      [standardize_schema]  ======================================================================
+2026-06-29 12:01:43  INFO      [standardize_schema]  Step 1: Loading schema detection report...
+2026-06-29 12:01:43  INFO      [analytics.standardization.schema_detector]  SchemaDetector loaded: 53 workbooks across 3 schema variant(s)
+2026-06-29 12:01:43  INFO      [standardize_schema]    Loaded 53 workbooks across 3 schema variant(s): ['Schema_A', 'Schema_B', 'Schema_C']
+2026-06-29 12:01:43  INFO      [standardize_schema]  Step 2: Loading schema_mapping.yaml (source of truth)...
+2026-06-29 12:01:43  INFO      [analytics.standardization.schema_mapper]  SchemaMapper loaded from YAML: C:\Users\HP\Downloads\rbi\rbi-analytics\config\schema_mapping.yaml  (3 schemas)
+2026-06-29 12:01:43  INFO      [standardize_schema]    Loaded 3 schema mapping(s)
+2026-06-29 12:01:43  INFO      [standardize_schema]  Step 3: Transforming 53 workbooks...
+2026-06-29 12:01:43  INFO      [analytics.standardization.workbook_transformer]  Transforming Jan2022       [Schema_B]  ATM2022JANUARY1C73A4D5438C48959894AEC2DA8AB3C5.XLSX
+2026-06-29 12:01:43  INFO      [analytics.standardization.workbook_transformer]  Transforming Feb2022       [Schema_C]  ATMFEBRUARY2022032DBE15C26844218E873BE29E764862.XLSX
+2026-06-29 12:01:43  INFO      [analytics.standardization.workbook_transformer]  Transforming Mar2022       [Schema_A]  ATMCARDSTATISTICSM202238D403B4F64C4257B7FB8542E1058924.XLSX
+2026-06-29 12:01:44  INFO      [analytics.standardization.workbook_transformer]  Transforming Apr2022       [Schema_A]  ATMAICSAPRIL2022DCE60947F453408BB0B9B12FC25B4FB3.XLSX
+2026-06-29 12:01:44  INFO      [analytics.standardization.workbook_transformer]  Transforming May2022       [Schema_A]  ATM24062022B1682B16A8DE46F9A4EF93B1A45F4483.XLSX
+2026-06-29 12:01:44  INFO      [analytics.standardization.workbook_transformer]  Transforming Jun2022       [Schema_A]  ATMJUNE2022609740452711440CA003589C4F9CA184.XLSX
+2026-06-29 12:01:45  INFO      [analytics.standardization.workbook_transformer]  Transforming Jul2022       [Schema_A]  ATMJULY20224C14FCD4FB824FF88D5F00BD92FF64C7.XLSX
+2026-06-29 12:01:45  INFO      [analytics.standardization.workbook_transformer]  Transforming Aug2022       [Schema_A]  ATMAUGUST20222A25E249961C42F5B5AD54F25F2FC9FD.XLSX
+2026-06-29 12:01:45  INFO      [analytics.standardization.workbook_transformer]  Transforming Sep2022       [Schema_A]  ATMSEPT2022757FCD4121974841840DF3A80AA9B5F0.XLSX
+2026-06-29 12:01:45  INFO      [analytics.standardization.workbook_transformer]  Transforming Oct2022       [Schema_A]  ATMOCTOBER202268A5EE9DC3C8404D931EEED487A22380.XLSX
+2026-06-29 12:01:46  INFO      [analytics.standardization.workbook_transformer]  Transforming Nov2022       [Schema_A]  ATMNOVEMBER202258C819A62B7A4E62A5CD18B89722B406.XLSX
+2026-06-29 12:01:46  INFO      [analytics.standardization.workbook_transformer]  Transforming Dec2022       [Schema_A]  ATMDECEMBER2022CFA6547F8B7F4CAD9711F84B0FDA47B4.XLSX
+2026-06-29 12:01:46  INFO      [analytics.standardization.workbook_transformer]  Transforming Jan2023       [Schema_A]  01ATM202390AF58B0729E4A70A0665091361E142A.XLSX
+2026-06-29 12:01:47  INFO      [analytics.standardization.workbook_transformer]  Transforming Feb2023       [Schema_A]  ATMCARDSFEBRUARY23338AEF0694164CA3A9699D81995BBD86.XLSX
+2026-06-29 12:01:47  INFO      [analytics.standardization.workbook_transformer]  Transforming Mar2023       [Schema_A]  ATMCARDSMARCH2326696F4AA2574B6FBA44619F2E06D710.XLSX
+2026-06-29 12:01:47  INFO      [analytics.standardization.workbook_transformer]  Transforming Apr2023       [Schema_A]  ATMCARDSAPRIL20238B7180C64D8C4C0E9DC53416B47F32F5.XLSX
+2026-06-29 12:01:48  INFO      [analytics.standardization.workbook_transformer]  Transforming May2023       [Schema_A]  ATMMAY2023DA5FCDE42EAC49DCA5CA96618D5B66DA.XLSX
+2026-06-29 12:01:48  INFO      [analytics.standardization.workbook_transformer]  Transforming Jun2023       [Schema_A]  ATMJUNE20235B987AE67A6F49A6918662DBF8A9E31D.XLSX
+2026-06-29 12:01:48  INFO      [analytics.standardization.workbook_transformer]  Transforming Jul2023       [Schema_A]  ATMJULY2023A656B1BC0E5849EC9CA8092193D69B66.XLSX
+2026-06-29 12:01:49  INFO      [analytics.standardization.workbook_transformer]  Transforming Aug2023       [Schema_A]  ATMAUGUST202319B50E68165143FFA625E49F3E6757D2.XLSX
+2026-06-29 12:01:49  INFO      [analytics.standardization.workbook_transformer]  Transforming Sep2023       [Schema_A]  CARDSTATISTICSSEP20237F9722FFFD2C4A648A621CB928EE955F.XLSX
+2026-06-29 12:01:49  INFO      [analytics.standardization.workbook_transformer]  Transforming Oct2023       [Schema_A]  CARDSTATISTICSOCT233FCD79949CF34355AB25245B3EFE2074.XLSX
+2026-06-29 12:01:49  INFO      [analytics.standardization.workbook_transformer]  Transforming Nov2023       [Schema_A]  CARDSTATISTICSNOV238027AEE4EAC345CB8DE1FBE6AACE7F28.XLSX
+2026-06-29 12:01:50  INFO      [analytics.standardization.workbook_transformer]  Transforming Dec2023       [Schema_A]  ATMCARDDECEMBER2023FB5BF1EF5FA6424F9BEFA688B5C97B6A.XLSX
+2026-06-29 12:01:50  INFO      [analytics.standardization.workbook_transformer]  Transforming Jan2024       [Schema_A]  ATMJAN2024A9E2477D787A44509449782EE3288B7F.XLSX
+2026-06-29 12:01:50  INFO      [analytics.standardization.workbook_transformer]  Transforming Feb2024       [Schema_A]  ATMCARDSTATISTICSFEBRUARY202457B7F81FA09D45F1B815AFE8F846DD66.XLSX
+2026-06-29 12:01:51  INFO      [analytics.standardization.workbook_transformer]  Transforming Mar2024       [Schema_A]  ATMMARCH202403D8106C31994EA790C3F5A29575EE6A.XLSX
+2026-06-29 12:01:51  INFO      [analytics.standardization.workbook_transformer]  Transforming Apr2024       [Schema_A]  ATMAPRIL20249C58DB8860BC4B84810C4A190E8231E5.XLSX
+2026-06-29 12:01:51  INFO      [analytics.standardization.workbook_transformer]  Transforming May2024       [Schema_A]  ATMMAY2024A8832E32046C4E5D913FC5D956BDDF57.XLSX
+2026-06-29 12:01:52  INFO      [analytics.standardization.workbook_transformer]  Transforming Jun2024       [Schema_A]  ATMJUNE20242BE0E594BAE0400EAD41F751AF675046.XLSX
+2026-06-29 12:01:52  INFO      [analytics.standardization.workbook_transformer]  Transforming Jul2024       [Schema_A]  ATMJULY202417221FE0DEB842AD882E7F1D08895B4F.XLSX
+2026-06-29 12:01:52  INFO      [analytics.standardization.workbook_transformer]  Transforming Aug2024       [Schema_A]  ATMAUGUST2024D6D2CC30F44742C9B65FDE9DC2397328.XLSX
+2026-06-29 12:01:53  INFO      [analytics.standardization.workbook_transformer]  Transforming Sep2024       [Schema_A]  ATMSEPTEMBER2024D5A37F1616A7422F8993C9ADDC479195.XLSX
+2026-06-29 12:01:53  INFO      [analytics.standardization.workbook_transformer]  Transforming Oct2024       [Schema_A]  ATMOCTOBER20246CDDFC7E6BE7495B947FA39FD754E0C9.XLSX
+2026-06-29 12:01:53  INFO      [analytics.standardization.workbook_transformer]  Transforming Nov2024       [Schema_A]  ATMNOVEMBER20244B5CD28EDD114270ADC008F52CC6B0D7.XLSX
+2026-06-29 12:01:53  INFO      [analytics.standardization.workbook_transformer]  Transforming Dec2024       [Schema_A]  ATMDECEMBER202438B02CA1A3AC4A2CB0702331BCE9CE34.XLSX
+2026-06-29 12:01:54  INFO      [analytics.standardization.workbook_transformer]  Transforming Jan2025       [Schema_A]  ATMJANUARY2025B1FB692B5934404B883922E995D5FDD4.XLSX
+2026-06-29 12:01:54  INFO      [analytics.standardization.workbook_transformer]  Transforming Feb2025       [Schema_A]  ATMFEBRUARY20257E29C21AB6AD4CDFAB6C02CE146FC553.XLSX
+2026-06-29 12:01:54  INFO      [analytics.standardization.workbook_transformer]  Transforming Mar2025       [Schema_A]  ATMMARCH202530FC885C0DD7498F9F94FA607430F097.XLSX
+2026-06-29 12:01:55  INFO      [analytics.standardization.workbook_transformer]  Transforming Apr2025       [Schema_A]  ATMAPRIL25A53BB941D2DD420396BFADA6710AE005.XLSX
+2026-06-29 12:01:55  INFO      [analytics.standardization.workbook_transformer]  Transforming May2025       [Schema_A]  ATMMAY2306202583416DC93AF04D958DBA2EFF4AA94D93.XLSX
+2026-06-29 12:01:56  INFO      [analytics.standardization.workbook_transformer]  Transforming Jun2025       [Schema_A]  ATMJUNE2025599A531681334E06B9CF942D0E25B921.XLSX
+2026-06-29 12:01:56  INFO      [analytics.standardization.workbook_transformer]  Transforming Jul2025       [Schema_A]  ATMJULY20259DD80A92103A477A88BEDB6A5DD9F70A.XLSX
+2026-06-29 12:01:57  INFO      [analytics.standardization.workbook_transformer]  Transforming Aug2025       [Schema_A]  ATMAUGUST2025FE83AB680ECC4DE48661FF1C2B66C15D.XLSX
+2026-06-29 12:01:57  INFO      [analytics.standardization.workbook_transformer]  Transforming Sep2025       [Schema_A]  ATMSEPTEMBER202541852720BAFD4A8A90E33F89B157583C.XLSX
+2026-06-29 12:01:57  INFO      [analytics.standardization.workbook_transformer]  Transforming Oct2025       [Schema_A]  ATMOCTOBER202555BCB90087E940BD92477C5AE7A66DE1.XLSX
+2026-06-29 12:01:57  INFO      [analytics.standardization.workbook_transformer]  Transforming Nov2025       [Schema_A]  ATMOCTOBER20251BB945D4B48243919FC75258A43E822A.XLSX
+2026-06-29 12:01:58  INFO      [analytics.standardization.workbook_transformer]  Transforming Dec2025       [Schema_A]  ATM122025010824B80F314664BFB1DA8F17935161.XLSX
+2026-06-29 12:01:58  INFO      [analytics.standardization.workbook_transformer]  Transforming Jan2026       [Schema_A]  ATMJANUARY20269497B2015AF240038E9599C7CDD09CAB.XLSX
+2026-06-29 12:01:59  INFO      [analytics.standardization.workbook_transformer]  Transforming Feb2026       [Schema_A]  ATMFEBRUARY2026041480995D57437F9DD1D9987E494405.XLSX
+2026-06-29 12:01:59  INFO      [analytics.standardization.workbook_transformer]  Transforming Mar2026       [Schema_A]  ATMMARCH20265F48EF7056E84759B802285873DD3FB3.XLSX
+2026-06-29 12:01:59  INFO      [analytics.standardization.workbook_transformer]  Transforming Apr2026       [Schema_A]  ATMAPRIL20265AF3EE208AF746979B772EED805CDCA8.XLSX
+2026-06-29 12:02:00  INFO      [analytics.standardization.workbook_transformer]  Transforming May2026       [Schema_A]  ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX
+2026-06-29 12:02:00  INFO      [standardize_schema]    Transformed: 53 ok, 0 error(s)
+2026-06-29 12:02:00  INFO      [standardize_schema]  Step 4: Validating canonical schema consistency...
+2026-06-29 12:02:00  INFO      [standardize_schema]    All 53 DataFrames conform to the canonical schema
+2026-06-29 12:02:00  INFO      [standardize_schema]  Step 5: Writing schema_mapping_report.json...
+2026-06-29 12:02:00  INFO      [analytics.standardization.report_generator]  Mapping report written: C:\Users\HP\Downloads\rbi\rbi-analytics\reports\schema_mapping_report.json
+2026-06-29 12:02:00  INFO      [standardize_schema]    Written: C:\Users\HP\Downloads\rbi\rbi-analytics\reports\schema_mapping_report.json
+2026-06-29 12:02:00  INFO      [standardize_schema]  ======================================================================
+2026-06-29 12:02:00  INFO      [standardize_schema]  STANDARDIZATION SUMMARY
+2026-06-29 12:02:00  INFO      [standardize_schema]    53 workbooks processed
+2026-06-29 12:02:00  INFO      [standardize_schema]    3 schema variants mapped
+2026-06-29 12:02:00  INFO      [standardize_schema]    0 mapping failures
+2026-06-29 12:02:00  INFO      [standardize_schema]    Canonical schema established: 40 columns
+2026-06-29 12:02:00  INFO      [standardize_schema]    Schema validation: PASSED
+2026-06-29 12:02:00  INFO      [standardize_schema]  
+2026-06-29 12:02:00  INFO      [standardize_schema]      Schema_A    51 files  |  28 cols mapped  |   8 NULL cols added
+2026-06-29 12:02:00  INFO      [standardize_schema]      Schema_B     1 files  |  17 cols mapped  |  19 NULL cols added
+2026-06-29 12:02:00  INFO      [standardize_schema]      Schema_C     1 files  |  17 cols mapped  |  19 NULL cols added
+2026-06-29 12:02:00  INFO      [standardize_schema]  ======================================================================
+2026-06-29 12:02:00  INFO      [standardize_schema]  Standardization log: C:\Users\HP\Downloads\rbi\rbi-analytics\logs\standardization.log

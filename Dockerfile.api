@@ -1,0 +1,45 @@
+# ── Dockerfile.api ────────────────────────────────────────────────────────────
+# FastAPI + uvicorn image
+# Includes the Parquet data files so the entrypoint can seed PostgreSQL
+# on first start without any external volume mount.
+# ──────────────────────────────────────────────────────────────────────────────
+
+FROM python:3.12-slim
+
+# Keeps Python from buffering stdout/stderr (important for container logs)
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1
+
+WORKDIR /app
+
+# Install OS-level deps needed by psycopg[binary] + polars
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        libpq5 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Python dependencies first (cached layer)
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application source
+COPY api/        ./api/
+COPY database/   ./database/
+COPY analytics/  ./analytics/
+COPY scripts/    ./scripts/
+COPY config/     ./config/
+
+# Copy only the Parquet files the loader needs (master + analytics)
+# raw/cleaned/processed are not needed at runtime
+COPY data/master/    ./data/master/
+COPY data/analytics/ ./data/analytics/
+
+# Copy and set up entrypoint
+COPY docker/entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
+
+EXPOSE 8000
+
+ENTRYPOINT ["/entrypoint.sh"]

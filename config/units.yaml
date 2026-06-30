@@ -1,0 +1,38 @@
+# config/units.yaml
+# Unit normalization rules for RBI ATM/POS/Card Statistics cleaning pipeline.
+#
+# The canonical schema stores Schema_A values in Rs'000 and Schema_B/C values
+# in Rupees Lakh.  This file drives the UnitNormalizer, which converts every
+# Rs'000 column to Lakh and removes the original Rs'000 columns so the cleaned
+# output has a single, consistent unit for all transaction values.
+#
+# Conversion:  1 Rs'000  =  0.01 Lakh  (because 1 Lakh = 1,00,000 Rs)
+
+rs000_to_lakh_factor: 0.01
+
+# Values whose absolute magnitude after conversion is below this threshold
+# are clamped to exactly 0.0.  Prevents float64 precision artifacts
+# (e.g. -3e-7) from propagating when near-zero Rs'000 values are multiplied
+# by 0.01.  Set to 0 to disable clamping.
+epsilon: 1.0e-6
+
+# _rs000 columns that already have a parallel _lakh column in the canonical
+# schema.  For Schema_A rows the _lakh column is null — we fill it from the
+# _rs000 column × factor.  For Schema_B/C rows the _lakh column already holds
+# the value and the _rs000 column is null, so no change occurs.
+fill_existing_lakh:
+  cc_pos_txn_val_rs000: cc_pos_txn_val_lakh
+  dc_pos_txn_val_rs000: dc_pos_txn_val_lakh
+
+# Schema_A-only _rs000 columns that have no canonical _lakh counterpart.
+# The UnitNormalizer creates a new _lakh column for each one (value × factor).
+# For Schema_B/C rows the source column is null, so the new column will also
+# be null — no data is lost.
+create_new_lakh:
+  cc_online_txn_val_rs000: cc_online_txn_val_lakh
+  cc_other_txn_val_rs000:  cc_other_txn_val_lakh
+  cc_atm_withdraw_val_rs000: cc_atm_withdraw_val_lakh
+  dc_online_txn_val_rs000: dc_online_txn_val_lakh
+  dc_other_txn_val_rs000:  dc_other_txn_val_lakh
+  dc_atm_withdraw_val_rs000: dc_atm_withdraw_val_lakh
+  dc_pos_withdraw_val_rs000: dc_pos_withdraw_val_lakh
